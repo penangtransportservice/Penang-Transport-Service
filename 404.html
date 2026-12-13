@@ -27,7 +27,7 @@
   <link rel="apple-touch-icon" href="logo.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -44,6 +44,9 @@
       --r: 20px;
       --sh: 0 10px 40px -12px rgba(30, 22, 0, .18);
       --sh2: 0 24px 60px -20px rgba(30, 22, 0, .28);
+      --display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+      --body: "Inter", "Plus Jakarta Sans", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      --mono: "Inter", "Plus Jakarta Sans", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
       box-sizing: border-box;
     }
 
@@ -61,7 +64,7 @@
     }
 
     body {
-      font-family: "Plus Jakarta Sans", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      font-family: var(--body);
       color: var(--ink);
       background: radial-gradient(circle at 50% 20%, rgba(212, 167, 63, .14), transparent 65%), var(--bg2);
       line-height: 1.7;
@@ -76,6 +79,15 @@
     a {
       color: inherit;
       text-decoration: none;
+    }
+
+    h1,
+    h2,
+    h3,
+    .brand,
+    .brand-title,
+    .fb {
+      font-family: var(--display);
     }
 
     ul {
@@ -595,7 +607,7 @@
       <a class="l" href="./#services" data-ms="Perkhidmatan">Services</a>
       <a class="l" href="./#routes" data-ms="Laluan">Routes</a>
       <a class="l" href="./#fleet" data-ms="Kenderaan">Fleet</a>
-      <a class="l" href="./#review" data-ms="Ulasan">Review</a>
+      <a class="l" href="./#faq">FAQ</a>
       <a class="l" href="./#contact" data-ms="Hubungi">Contact</a>
       <button class="lang" id="lg" aria-label="Language">BM</button>
     </nav>
@@ -632,7 +644,7 @@
         <a href="./#services" data-ms="Perkhidmatan">Services</a>
         <a href="./#routes" data-ms="Laluan">Routes</a>
         <a href="./#fleet" data-ms="Kenderaan">Fleet</a>
-        <a href="./#review" data-ms="Ulasan">Review</a>
+        <a href="./#faq">FAQ</a>
         <a href="./#contact" data-ms="Hubungi">Contact</a>
       </div>
       <div>
